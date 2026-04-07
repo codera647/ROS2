@@ -1,0 +1,7 @@
+# ROS 2 Python dependencies used by this project.
+# Note: These packages are typically provided by your ROS 2 installation
+# rather than installed from PyPI in a standalone virtual environment.
+
+rclpy
+geometry_msgs
+turtlesim
